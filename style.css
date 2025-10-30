@@ -1,0 +1,196 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  background-color: #b71c1c;
+  color: white;
+  padding: 20px 0;
+}
+
+nav {
+  text-align: center;
+  background-color: #f1f1f1;
+  padding: 10px;
+}
+
+/* Navigation buttons animation */
+.nav-btn {
+  background-color: #b71c1c;
+  color: white;
+  border: none;
+  margin: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: transform 0.3s, background-color 0.3s;
+  text-decoration: none; /* Add this for anchor tags */
+  display: inline-block; /* Add this for anchor tags */
+}
+
+.nav-btn:hover {
+  background-color: #b71c1c;
+  transform: scale(1.1);
+}
+
+/* Section containers */
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+img, video {
+  display: block;
+  margin: 20px auto;
+  border-radius: 8px;
+}
+
+/* Section Titles (Purpose & Dashain) */
+.container h2 {
+  color: #c90d0d; /* Red color */
+  font-weight: bold;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+/* Section subheadings (h3) in red */
+h3 {
+  color: #b71c1c; /* Red color */
+  font-weight: bold;
+}
+
+/* Bold text (strong) in red */
+strong {
+  color: #181717; /* Red color */
+}
+/* Custom Properties */
+:root {
+    --header-bg-color: #c72c2c;
+    --text-color: white;
+    --logo-height: 50px; /* Compact size */
+    --padding-sides: 15px; 
+}
+
+/* 1. Main Header Styling (The top red bar) */
+.main-header {
+    background-color: var(--header-bg-color);
+    padding: 5px var(--padding-sides);
+    height: 70px;
+    
+    /* Crucial: Use space-between to push the three items (logo, text, spacer) apart */
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+/* 2. Logo Container (Left Block) */
+.logo-container {
+    display: flex;
+    align-items: center;
+    /* Prevents the logo block from resizing */
+    flex-shrink: 0; 
+    /* The width of this element (50px image + 0 padding/margin) is used to calculate the spacer width. */
+}
+
+/* 3. Logo Image Styling */
+.logo-img {
+    height: var(--logo-height); 
+    width: auto; 
+}
+
+/* 4. Title and Tagline Text Styling (Center Block) */
+.title-text {
+    /* Allows the text block to expand and take up the space between the logo and spacer */
+    flex-grow: 1; 
+    /* Crucial: Centers the text content inside this block */
+    text-align: center; 
+}
+
+.title-text h1 {
+    color: var(--text-color);
+    font-size: 1.5em; 
+    font-weight: bold;
+    line-height: 1.2; 
+    margin-bottom: 2px;
+}
+
+.title-text p {
+    color: var(--text-color);
+    font-size: 0.9em;
+    margin-top: 0;
+   font-weight: 350; 
+}
+
+/* 5. Right Block (The Spacer) */
+.logo-spacer {
+    /* IMPORTANT: Must have the exact same width as the logo's container 
+       (logo height is 50px, width is auto/50px, so we set a fixed width of 50px) */
+    height: var(--logo-height); 
+    width: 10%; 
+    visibility: hidden; /* Hides the empty spacer from view */
+    flex-shrink: 0;
+}
+/* 1. Hero Image Container Styling */
+.hero-image-banner {
+    /* Ensures the image container spans the full width of the viewport */
+    width: 100%; 
+    /* Centers the image horizontally */
+    text-align: center; 
+    /* Set a max-height or min-height if you want to control its aspect ratio */
+    max-height: 150px; 
+    overflow: hidden; /* Important: Clips the image if it exceeds max-height */
+}
+
+/* 2. Image Scaling and Placement */
+.hero-img {
+    /* Makes the image span the full width of its container (100% of the viewport) */
+    width: 100%; 
+    /* Ensures the image retains its proportions and covers the container area. */
+    height: 100%;
+    object-fit: cover; 
+    /* Ensures no vertical gap below the image */
+    display: block; 
+}
+
+
+/* --- Styling for the Navigation Buttons (Secondary Nav) --- */
+
+.secondary-nav {
+    display: flex;
+    justify-content: center; /* Centers the buttons horizontally */
+    padding: 5px 0;
+    background-color: white; /* Or transparent, if the content is immediately below */
+}
+
+.nav-button {
+    background-color: #f7b7a6; /* A lighter red/orange */
+    color: #c72c2c; /* The deep red text */
+    border: none;
+    padding: .5px 1px;
+    font-size: .5em;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 2px;
+    margin: 0 5px;
+    transition: background-color 0.3s;
+}
+
+.nav-button.active {
+    background-color: #c72c2c; /* Red background for the active button */
+    color: white;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #b71c1c;
+  color: white;
+}
